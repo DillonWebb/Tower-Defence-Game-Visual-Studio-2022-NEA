@@ -1,0 +1,4 @@
+C:\Users\redfi\source\repos\TowerDefenseGame\TowerDefenseGame\obj\Debug\TowerDefenseGame.csproj.AssemblyReference.cache
+C:\Users\redfi\source\repos\TowerDefenseGame\TowerDefenseGame\obj\Debug\TowerDefenseGame.Properties.Resources.resources
+C:\Users\redfi\source\repos\TowerDefenseGame\TowerDefenseGame\obj\Debug\TowerDefenseGame.csproj.GenerateResource.cache
+C:\Users\redfi\source\repos\TowerDefenseGame\TowerDefenseGame\obj\Debug\TowerDefenseGame.csproj.CoreCompileInputs.cache
